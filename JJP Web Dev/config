@@ -1,0 +1,4 @@
+Host acsweb
+  HostName acsweb.ucsd.edu
+  User mitochondriaclub
+  Port 22

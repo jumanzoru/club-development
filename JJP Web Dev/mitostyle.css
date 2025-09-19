@@ -1,0 +1,1090 @@
+/* 
+    Website for Mitochondria Club at UC San Diego
+    Created by: Jefferson Umanzor, Phillip Schiffman, and Joshua Caneday
+*/
+
+/* Font */
+html , body { font-family: 'Poppins', sans-serif; }
+
+/* 
+---------------------------------------------
+basic things start
+--------------------------------------------- 
+*/
+
+button { margin-right: 10px !important; }
+
+html, body { overflow-x: hidden; } /* prevent horizontal swiping */
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0; padding: 0;} /* remove white sidebars */
+
+body, input, select, textarea {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.65;
+  background-image: url('https://images.pexels.com/photos/7130532/pexels-photo-7130532.jpeg?auto=compress&cs=tinysrgb&w=600');
+}
+
+.pink-text { color: pink; display: inline; }
+
+.center { text-align: center; }
+
+.top { padding-top: 6vh !important; }
+
+.bottom { padding-bottom: 6vh !important; }
+
+.green {
+  background: linear-gradient(#78a77c, #4f7f52);
+  color: white;
+}
+
+/* maybe */
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.3;
+  letter-spacing: 0.125rem;
+  display: relative;
+}
+
+h2 {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  letter-spacing: 0.125rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+h4 {
+  font-size: 0.8rem;
+}
+
+h5 {
+  font-size: 0.7rem;
+}
+
+h6 {
+  font-size: 0.6rem;
+}
+
+p { 
+  font-size: 1rem; 
+}
+
+/* 
+---------------------------------------------
+basic things end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+navigation bar start
+--------------------------------------------- 
+*/
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 3;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    overflow: hidden;
+    background-color: #39583b;
+    height: 80px;
+  }
+  
+nav li {
+    float: left;
+    text-decoration: none;
+}
+  
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 25px 16px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav img {
+  height: 60%;
+  padding-top: 30%;
+}
+  
+nav li a:hover {
+    color: pink;
+    text-decoration: none !important;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    justify-content: center; 
+}
+
+nav ul li {
+  margin: 0px 10px; 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* 
+---------------------------------------------
+navigation bar end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+header start
+--------------------------------------------- 
+*/
+#introduction { 
+  color: white;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  /* mitochondria image */
+  /*
+  background-image: url('https://nourishmedicine.com/wp-content/uploads/2021/07/Untitleddesign-42.png');
+  */
+  /* GEISEL BACKGROUND */
+  background-image: url('https://images.unsplash.com/photo-1656139789469-e84efe50a9e2?auto=format&fit=crop&q=80&w=1740&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+#introduction h1 { 
+  padding-top: 25vh;
+  font-size: 55px;
+  text-align: left;
+  padding-left: 10%;
+}
+
+/* avoid overlap with navigation bar*/
+.overlap {
+  padding-top: 50px;
+}
+
+#introduction::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+	display: block;
+	height: 100%;
+	width: 100%;
+  background-color: rgba(19, 21, 25, 0.7);
+}
+
+.bg-image-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+#introduction p {
+  max-width: 750px;
+  font-weight: 500;
+  padding-left: 10%;
+}
+
+.separator {
+  height: 6px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: white;
+  margin-left: 10%;
+  margin-bottom: 40px;
+}
+
+/* 
+---------------------------------------------
+header end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+by the numbers start
+--------------------------------------------- 
+*/
+
+#by-the-numbers h1 {
+  margin-top: 0;
+  text-shadow: 2px 2px 0 black, -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black
+}
+
+#by-the-numbers h3 {
+  margin-bottom: 5px;
+  font-size: 20px;
+  text-shadow: 2px 2px 0 black, -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black
+}
+
+#by-the-numbers {
+  color: #fff;
+  padding: 50px
+  
+}
+
+.nums-item {
+  color: #333;
+  display: flex;
+  border: 5px solid pink;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  width: 32.5vw;
+  align-self: center;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3); /* Adding shadow */
+  transition: transform 0.6s ease-in-out; /* Smooth transition */
+  background-image: url('https://content.codecademy.com/courses/learn-css-selectors-visual-rules/hypnotize_bg.png');
+}
+
+#nums-icon {
+  color: pink;
+  font-size: 60px;
+  margin-right: 40px;
+  align-self: center;
+} 
+
+
+.nums-item-pair {
+  display: flex;
+  gap: 5vw;
+  justify-content: space-between;
+  margin-left: 12.5vw;
+  margin-right: 12.5vw;
+}
+
+/* Hop Animation */
+
+@keyframes hop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.nums-item:hover {
+  animation: hop 0.6s ease-in-out;
+}
+
+/* 
+---------------------------------------------
+by the numbers end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+awareness start
+--------------------------------------------- 
+*/
+
+.duo { 
+  display: flex;
+  gap: 5vw;
+  justify-content: center;
+  align-items: center; /* vertically */
+}
+
+.duo p {
+  font-size: 20px;
+}
+
+#awareness .top {
+  padding-top: 3vh !important;
+}
+
+#awareness .bottom {
+  padding-bottom: 3vh !important;
+}
+
+.duo h2 {
+  font-weight: 540;
+  font-size: 30px;
+}
+
+#awareness { 
+  background-color: #e1e1e1;
+  color: #000;
+}
+
+#Mito-Hook {
+  padding-left: 3%;
+}
+
+/* 
+---------------------------------------------
+awareness end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+get involved start
+--------------------------------------------- 
+*/
+
+.get-involved button {
+  color: white !important;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+}
+
+.get-involved .top {
+  padding-top: 10vh !important;
+}
+
+.get-involved .bottom {
+  padding-bottom: 10vh !important;
+}
+
+.get-involved { 
+  color: #333;
+  position: relative;
+  text-align: left;
+  background-image: url('https://images.pexels.com/photos/7130532/pexels-photo-7130532.jpeg?auto=compress&cs=tinysrgb&w=600');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.get-involved h1 {
+  font-weight: 540;
+  font-size: 2.5em;
+}
+
+.get-involved::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+	display: block;
+	height: 100%;
+	width: 100%;
+}
+
+.involved-bg-image-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  margin-left: 15vw;
+  margin-right: 15vw;
+  gap: 2vw;
+  align-items: center;
+}
+
+.involved-connect {
+  position: relative;
+}
+
+.get-involved img {
+  width: 30vw;
+}
+
+.get-involved p {
+  padding-bottom: 10px;
+  font-size: 1.25em;
+}
+
+.pad-left {
+  margin-left: 8vw;
+}
+
+.pink-button { background-color: pink; }
+
+.funky-border img {
+  border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%;
+  object-fit: cover; /* Maintain aspect ratio */
+  border: 2px solid white;
+  
+  /* Experiment with the polygon values to create a funky shape */
+}
+
+/* 
+---------------------------------------------
+get involved end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+sponsors start
+--------------------------------------------- 
+*/
+
+.affiliates {
+  color: white;
+  background: linear-gradient(#78a77c, #4f7f52);
+}
+
+.affiliates h1 {
+  text-shadow: 2px 2px 0 black, -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black
+}
+
+.affiliates h2 {
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.affiliates p {
+  margin-left: 10vw;
+  margin-right: 10vw;
+  letter-spacing: 2px;
+  line-height: 40px;
+  font-size: 18px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Affiliate-Container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Affiliate-Container img{
+  max-width: 15%;
+  max-height: auto;
+  margin-left: 5%;
+  vertical-align: middle;
+}
+
+/* 
+---------------------------------------------
+sponsors end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+officers slider start
+--------------------------------------------- 
+*/
+
+#officers_div {
+  background-image: url('https://images.pexels.com/photos/7130532/pexels-photo-7130532.jpeg?auto=compress&cs=tinysrgb&w=600');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+
+#officers_div a:visited {
+  color: white;
+  text-decoration: none;
+}
+
+#officers_div h1 {
+  text-align: center;
+  padding-bottom: 20px;
+  color: white;
+  text-shadow: 2px 2px 0 black, -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black
+}
+
+#officers_div a {
+  text-decoration: none;
+}
+
+#officers_div img {
+  border-radius: 30px;
+}
+
+.officer_pic {
+  height: 400px;
+  align-self: center;
+  padding: 10px;
+}
+
+/* Basic CSS for the scroll container and content */
+.scroll-container {
+  padding-bottom: 100px;
+  width: 100%;
+  overflow-x: scroll;
+  white-space: nowrap;
+  scroll-behavior: smooth; /* Smooth scrolling */
+}
+  
+.first-item { margin-left: 5vw !important; }
+.last-item { margin-right: 5vw !important; }
+
+  .scroll-content {
+    display: inline-block;
+  }
+  
+  .item {
+    align-items: center;
+    justify-content: center;
+    background-color: #333;
+    display: inline-block;
+    margin-right: 15px; /* Space between items */
+    padding: 15px;
+    border: 5px solid #39863e;
+    border-radius: 20px;
+    transition: background-color 0.4s ease-in-out; /* Smooth transition for background color */
+  }
+
+  .item:hover {
+    background-color: white;
+    color: #333;
+  }
+
+  /* Checkbox for manual scrolling */
+  .scroll-trigger {
+    display: none;
+  }
+  
+  .scroll-label {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 400px;
+    height: 40px;
+    background-color: #ccc;
+    cursor: pointer;
+  }
+  
+  /* Checkbox styling to change label appearance */
+  .scroll-trigger:checked + .scroll-label {
+    background-color: #333;
+    color: #fff;
+  }
+
+/* 
+---------------------------------------------
+officers slider end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+form start
+--------------------------------------------- 
+*/
+
+form {
+  margin: 0 0 2rem 0;
+}
+
+  form > :last-child {
+    margin-bottom: 0;
+  }
+
+  form > .fields {
+    display: -moz-flex;
+    display: -webkit-flex;
+    display: -ms-flex;
+    display: flex;
+    -moz-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    width: calc(100% + 3rem);
+    margin: -1.5rem 0 2rem -1.5rem;
+  }
+
+    form > .fields > .field {
+      -moz-flex-grow: 0;
+      -webkit-flex-grow: 0;
+      -ms-flex-grow: 0;
+      flex-grow: 0;
+      -moz-flex-shrink: 0;
+      -webkit-flex-shrink: 0;
+      -ms-flex-shrink: 0;
+      flex-shrink: 0;
+      padding: 1.5rem 0 0 1.5rem;
+      width: calc(100% - 1.5rem);
+    }
+
+      form > .fields > .field.half {
+        width: calc(50% - 0.75rem);
+      }
+
+      form > .fields > .field.third {
+        width: calc(100%/3 - 0.5rem);
+      }
+
+      form > .fields > .field.quarter {
+        width: calc(25% - 0.375rem);
+      }
+
+  @media screen and (max-width: 480px) {
+
+    form > .fields {
+      width: calc(100% + 3rem);
+      margin: -1.5rem 0 2rem -1.5rem;
+    }
+
+      form > .fields > .field {
+        padding: 1.5rem 0 0 1.5rem;
+        width: calc(100% - 1.5rem);
+      }
+
+        form > .fields > .field.half {
+          width: calc(100% - 1.5rem);
+        }
+
+        form > .fields > .field.third {
+          width: calc(100% - 1.5rem);
+        }
+
+        form > .fields > .field.quarter {
+          width: calc(100% - 1.5rem);
+        }
+
+  }
+
+label {
+  color: #000000;
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.2rem;
+  line-height: 1.5;
+  margin: 0 0 1rem 0;
+  text-transform: uppercase;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  -moz-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  -webkit-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  -ms-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  background-color: #6ead73;
+  border-radius: 4px;
+  border: solid 1px #000000;
+  color: inherit;
+  display: block;
+  outline: 0;
+  padding: 0 1rem;
+  text-decoration: none;
+  width: 100%;
+}
+
+  input[type="text"]:invalid,
+  input[type="password"]:invalid,
+  input[type="email"]:invalid,
+  input[type="tel"]:invalid,
+  select:invalid,
+  textarea:invalid {
+    box-shadow: none;
+  }
+
+  input[type="text"]:focus,
+  input[type="password"]:focus,
+  input[type="email"]:focus,
+  input[type="tel"]:focus,
+  select:focus,
+  textarea:focus {
+    background: rgba(255, 255, 255, 0.075);
+    border-color: #000000;
+    box-shadow: 0 0 0 1px #000000;
+  }
+
+select {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' preserveAspectRatio='none' viewBox='0 0 40 40'%3E%3Cpath d='M9.4,12.3l10.4,10.4l10.4-10.4c0.2-0.2,0.5-0.4,0.9-0.4c0.3,0,0.6,0.1,0.9,0.4l3.3,3.3c0.2,0.2,0.4,0.5,0.4,0.9 c0,0.4-0.1,0.6-0.4,0.9L20.7,31.9c-0.2,0.2-0.5,0.4-0.9,0.4c-0.3,0-0.6-0.1-0.9-0.4L4.3,17.3c-0.2-0.2-0.4-0.5-0.4-0.9 c0-0.4,0.1-0.6,0.4-0.9l3.3-3.3c0.2-0.2,0.5-0.4,0.9-0.4S9.1,12.1,9.4,12.3z' fill='%23ffffff' /%3E%3C/svg%3E");
+  background-size: 1.25rem;
+  background-repeat: no-repeat;
+  background-position: calc(100% - 1rem) center;
+  height: 2.75rem;
+  padding-right: 2.75rem;
+  text-overflow: ellipsis;
+}
+
+  select option {
+    color: #000000;
+    background: #1b1f22;
+  }
+
+  select:focus::-ms-value {
+    background-color: #55935a;
+  }
+
+  select::-ms-expand {
+    display: none;
+  }
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select {
+  height: 2.75rem;
+}
+
+textarea {
+  padding: 0.75rem 1rem;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: block;
+  float: left;
+  margin-right: -2rem;
+  opacity: 0;
+  width: 1rem;
+  z-index: -1;
+}
+
+  input[type="checkbox"] + label,
+  input[type="radio"] + label {
+    text-decoration: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    color: #000000;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 300;
+    margin: 0 0 0.5rem 0;
+    padding-left: 2.65rem;
+    padding-right: 0.75rem;
+    position: relative;
+  }
+
+    input[type="checkbox"] + label:before,
+    input[type="radio"] + label:before {
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-font-smoothing: antialiased;
+      display: inline-block;
+      font-style: normal;
+      font-variant: normal;
+      text-rendering: auto;
+      line-height: 1;
+      text-transform: none !important;
+      font-family: 'Font Awesome 5 Free';
+      font-weight: 900;
+    }
+
+    input[type="checkbox"] + label:before,
+    input[type="radio"] + label:before {
+      -moz-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+      -webkit-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+      -ms-transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+      transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+      border-radius: 4px;
+      border: solid 1px #000000;
+      content: '';
+      display: inline-block;
+      height: 1.65rem;
+      left: 0;
+      line-height: 1.65rem;
+      position: absolute;
+      text-align: center;
+      top: -0.15rem;
+      width: 1.65rem;
+    }
+
+  input[type="checkbox"]:checked + label:before,
+  input[type="radio"]:checked + label:before {
+    background: #000000 !important;
+    border-color: #000000 !important;
+    color: #1b1f22;
+    content: '\f00c';
+  }
+
+  input[type="checkbox"]:focus + label:before,
+  input[type="radio"]:focus + label:before {
+    background: rgba(255, 255, 255, 0.075);
+    border-color: #000000;
+    box-shadow: 0 0 0 1px #000000;
+  }
+
+input[type="checkbox"] + label:before {
+  border-radius: 4px;
+}
+
+input[type="radio"] + label:before {
+  border-radius: 100%;
+}
+
+::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1.0;
+}
+
+:-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1.0;
+}
+
+::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1.0;
+}
+
+:-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1.0;
+}
+
+.formerize-placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1.0;
+}
+
+/* Button */
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+button,
+.button {
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  -moz-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  -webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  -ms-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  background-color: #55935a;
+  border-radius: 4px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #ffffff;
+  color: white !important;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 300;
+  height: 2.75rem;
+  letter-spacing: 0.2rem;
+  line-height: 2.75rem;
+  outline: 0;
+  padding: 0 1.25rem 0 1.35rem;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+  input[type="submit"]:hover,
+  input[type="reset"]:hover,
+  input[type="button"]:hover,
+  button:hover,
+  .button:hover {
+    scale: 105%;
+  }
+
+  input[type="submit"]:active,
+  input[type="reset"]:active,
+  input[type="button"]:active,
+  button:active,
+  .button:active {
+    background-color: rgba(255, 255, 255, 0.175);
+  }
+
+  input[type="submit"].icon:before,
+  input[type="reset"].icon:before,
+  input[type="button"].icon:before,
+  button.icon:before,
+  .button.icon:before {
+    margin-right: 0.5em;
+  }
+
+  input[type="submit"].fit,
+  input[type="reset"].fit,
+  input[type="button"].fit,
+  button.fit,
+  .button.fit {
+    width: 100%;
+  }
+
+  input[type="submit"].small,
+  input[type="reset"].small,
+  input[type="button"].small,
+  button.small,
+  .button.small {
+    font-size: 0.6rem;
+    height: 2.0625rem;
+    line-height: 2.0625rem;
+  }
+
+  input[type="submit"].primary,
+  input[type="reset"].primary,
+  input[type="button"].primary,
+  button.primary,
+  .button.primary {
+    background-color: #55935a;
+    color: #1b1f22 !important;
+    font-weight: 600;
+  }
+
+  input[type="submit"].disabled, input[type="submit"]:disabled,
+  input[type="reset"].disabled,
+  input[type="reset"]:disabled,
+  input[type="button"].disabled,
+  input[type="button"]:disabled,
+  button.disabled,
+  button:disabled,
+  .button.disabled,
+  .button:disabled {
+    pointer-events: none;
+    cursor: default;
+    opacity: 0.25;
+  }
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+button {
+  line-height: calc(2.75rem - 2px);
+}
+
+/* 
+---------------------------------------------
+form end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+other get involved possibility start
+--------------------------------------------- 
+*/
+
+.get-involved-students-other button {
+  color: white !important;
+}
+
+.get-involved-students-other { 
+  color: white;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('https://images.unsplash.com/photo-1461532257246-777de18cd58b?q=80&w=1752&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+.get-involved-students-other h1 {
+  padding: 100px;
+}
+
+.get-involved-students-other::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+  display: block;
+  height: 100%;
+
+  width: 100%;
+  background-color: rgba(19, 21, 25, 0.8);
+}
+
+.involved-bg-image-content-other {
+  position: relative;
+  z-index: 2;
+  padding: 100px;
+  padding-bottom: 15rem;
+}
+
+.pink-button-other { background-color: pink; }
+
+/* 
+---------------------------------------------
+other get involved possibility end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+footer start
+--------------------------------------------- 
+*/
+
+/* Footer styles */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer .top {
+  padding-top: 4vh !important;
+}
+
+footer .bottom {
+  padding-bottom: 4vh !important;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Footer text styles */
+.footer-content p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Social icons container styles */
+.social-icons {
+  font-size: 40px; /* Adjust the size of the icons */
+}
+
+footer h1 {
+  font-size: 30px;
+}
+
+/* Additional CSS for hover animation */
+.icon-link {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s ease-in-out; /* Adding transition for smoothness */
+}
+
+.icon-link:hover {
+  transform: scale(1.3); /* Scale the icon on hover */
+}
+
+
+/* 
+---------------------------------------------
+footer end
+--------------------------------------------- 
+*/

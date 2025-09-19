@@ -1,0 +1,193 @@
+/* 
+---------------------------------------------
+basic things start
+--------------------------------------------- 
+*/
+
+html, body { overflow-x: hidden; } /* prevent horizontal swiping */
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0; padding: 0; } /* remove white sidebars */
+
+p {
+    text-align: center;
+    font-size: 25px;
+    padding-left: 25px;
+}
+
+
+
+h3 {
+    text-align: center;
+    color: white;
+}
+
+.top { padding-top: 6vh !important; }
+
+.bottom { padding-bottom: 6vh !important; }
+
+.green {
+  background-color: #6bac71;
+}
+
+/* 
+---------------------------------------------
+basic things end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+get involved start
+--------------------------------------------- 
+*/
+
+.get-involved .top {
+    margin-top: 80px;
+}
+
+/* 
+---------------------------------------------
+get involved end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+content 1 end
+--------------------------------------------- 
+*/
+
+.Why-To-Join{
+    color: black;
+    border: 2px solid black;
+    padding-top: 0.1vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Why-To-Join ul {
+  color: black; 
+    margin-right: 10vw;
+    list-style: none;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Why-To-Join ul li{
+  font-weight: bold;
+  background-image: url('https://content.codecademy.com/courses/learn-css-selectors-visual-rules/hypnotize_bg.png');
+  border-radius: 5%;
+  width: 800px;
+
+}
+
+
+.Dropdown {
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.title{
+  text-align: center;
+  height: 4px;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.dividerline {
+  height: 3px;
+  margin-left: 28vw;
+  width: 250px;
+  background-color: gold;
+}
+
+.otherdividerline {
+  height: 3px;
+  margin-left: 58vw;
+  width: 250px;
+  background-color: gold;
+}
+
+
+.Why-To-Join p {
+  text-align: left;
+  color: black;
+  font-weight: normal;
+}
+
+
+.special li {
+  color:black !important;
+  text-align: left !important; 
+  list-style-type: square !important;
+  margin-left: 5vw;
+  font-size: 25px;
+  width: 660px !important;
+  font-weight: normal !important;
+}
+
+
+/* 
+---------------------------------------------
+content 1 end
+--------------------------------------------- 
+*/
+
+/* 
+---------------------------------------------
+get involved start
+--------------------------------------------- 
+*/
+
+.get-involved-students button {
+    color: white !important;
+  }
+  
+  .get-involved-students { 
+    border: 2px solid black;
+    color: white;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('https://digitalworkplace.global.fujitsu.com/wp-content/uploads/2020/02/iStock-1093935162.jpg');
+  }
+  
+  .get-involved-students h1 {
+    padding: 100px;
+  }
+  
+  .get-involved-students::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    pointer-events: none;
+      display: block;
+      height: 100%;
+      width: 100%;
+    background-color: rgba(19, 21, 25, 0.8);
+  }
+  
+  .involved-bg-image-content {
+    position: relative;
+    z-index: 2;
+    padding: 100px;
+    padding-bottom: 15rem;
+  }
+  
+  .pink-button { background-color: pink; }
+  
+  /* 
+  ---------------------------------------------
+  get involved end
+  --------------------------------------------- 
+  */
+
+  #footer {
+    border: 2px solid black;
+  }
